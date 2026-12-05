@@ -15,7 +15,7 @@ Built by Higher Learning Technologies (the team behind NCLEX Mastery, trusted by
 - **We are not a staffing agency.**
 - **Retention-based hiring terms:** You pay nothing until your nurse has stayed three months. Then 5% of first-year salary, and 5% more at one year.
 - **Direct hiring-system delivery:** We put each nurse's application directly into your Workday, Oracle, Taleo, iCIMS, or recruiting inbox.
-- **Sponsor-a-Student cohorts:** Reach graduating nursing students 90 days before graduation inside NCLEX Mastery Pro ($200 per student upfront in cohorts of 25, 50, or 125 students, including a hospital sponsor badge in the study flow, a hosted residency Q&A, and priority interviews).
+- **Sponsor-a-Student cohorts:** Reach graduating nursing students 90 days before graduation inside NCLEX Mastery Pro (cohorts of 25, 50, or 125 graduating students — pull current per-student and cohort pricing live via `get_employer_hiring_terms`, including Mastery Pro access, a hospital sponsor badge in the study flow, a hosted residency Q&A, and priority interviews).
 
 ## Install Employer Recruiting Skills (`skills.sh`)
 
@@ -56,7 +56,7 @@ claude mcp add --transport http nursing-mastery-employers https://www.nursingmas
 
 ## Looking for a Nursing Job?
 
-Use the companion Nurse Career Plugin at https://github.com/Awhitter/nursing-mastery-plugin (33 live tools for searching 227,000+ US nursing jobs, pay benchmarks, career tools, and a free Career Locker).
+Use the companion Nurse Career Plugin at https://github.com/Awhitter/nursing-mastery-plugin (33 live tools for searching 227,000+ US nursing jobs, pay benchmarks, career tools, and a personal Career Locker).
 
 ## License
 
