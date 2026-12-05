@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.nursingmastery/employers",
+  "title": "Nursing Mastery for Employers",
+  "description": "Live US nurse hiring market pay, hospital page audits, ATS routing, and direct-hire terms.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.nursingmastery.com/ai-assistants#employers",
+  "repository": {
+    "url": "https://github.com/Awhitter/nursing-mastery-employers-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.nursingmastery.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.nursingmastery.com/mcp/employers"
+    }
+  ]
+}

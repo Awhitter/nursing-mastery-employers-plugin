@@ -1,0 +1,13 @@
+{
+  "name": "nursing-mastery-employers",
+  "version": "1.0.0",
+  "description": "Local US nurse pay benchmarks, hospital page audit, ATS application routing, and retention-based nurse hiring tools for healthcare employers.",
+  "author": {
+    "name": "Higher Learning Technologies",
+    "email": "support@nursingmastery.com",
+    "url": "https://www.nursingmastery.com/for-employers"
+  },
+  "homepage": "https://www.nursingmastery.com/ai-assistants#employers",
+  "privacyPolicyUrl": "https://www.nursingmastery.com/ai-assistants/privacy",
+  "keywords": ["nurse-recruiting", "healthcare-hiring", "hospital-hr", "nurse-pay", "ats-routing"]
+}

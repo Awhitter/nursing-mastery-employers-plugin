@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nursing-mastery-employers",
+  "version": "1.0.0",
+  "description": "Local US nurse pay benchmarks, hospital page audit, ATS application routing, and retention-based nurse hiring tools for healthcare employers.",
+  "author": {
+    "name": "Higher Learning Technologies",
+    "email": "support@nursingmastery.com",
+    "url": "https://www.nursingmastery.com/for-employers"
+  },
+  "homepage": "https://www.nursingmastery.com/ai-assistants#employers",
+  "keywords": [
+    "nurse recruiting",
+    "healthcare hiring",
+    "hospital staffing",
+    "nurse pay benchmark",
+    "Workday",
+    "iCIMS",
+    "nurse residency"
+  ]
+}
