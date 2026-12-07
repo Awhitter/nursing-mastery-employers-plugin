@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nursing-mastery-employers",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Local US nurse pay benchmarks, hospital page audit, ATS application routing, and retention-based nurse hiring tools for healthcare employers.",
   "author": {
     "name": "Higher Learning Technologies",

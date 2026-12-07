@@ -1,6 +1,6 @@
 # Nursing Mastery for Employers Plugin & Skills
 
-Connect Claude, ChatGPT, Cursor, or any MCP assistant to **Nursing Mastery for Employers** (`nursingmastery.com/for-employers`) to benchmark live local nurse pay, inspect competing postings, audit your hospital's Nursing Mastery page, route nurse applications into Workday, Oracle, Taleo, iCIMS, or email, and compare transparent retention-based hiring terms across **6 live MCP tools**.
+Connect Claude, ChatGPT, Cursor, or any MCP assistant to **Nursing Mastery for Employers** (`nursingmastery.com/for-employers`) to benchmark live local nurse pay and active state nurse supply, inspect competing postings, audit your hospital's Nursing Mastery page (open roles, waiting applications, matched open-to-offers nurses, and detected hiring system), route nurse applications into Workday, Oracle, Taleo, iCIMS, or email, and compare transparent retention-based hiring terms across **6 live MCP tools**.
 
 Built by Higher Learning Technologies (the team behind NCLEX Mastery, trusted by 4M+ nursing students and nurses).
 
@@ -26,8 +26,8 @@ npx skills add Awhitter/nursing-mastery-employers-plugin
 Four focused skills built for hospital recruiters, nurse managers, CNOs, residency directors, and rural HR leads:
 
 - `nursing-mastery-employers` — Complete routing across all 6 live employer recruiting MCP tools.
-- `benchmark-local-nurse-pay` — Pull live local posted RN, LPN/LVN, NP, CRNA, and CNM pay bands plus competing open roles before opening a req or building a residency offer.
-- `set-up-hospital-hiring-page` — Audit your hospital's Nursing Mastery page, check Workday/Oracle/Taleo/iCIMS application delivery, and set up your employer page.
+- `benchmark-local-nurse-pay` — Pull live local posted RN, LPN/LVN, CNA, NP, CRNA, and CNM pay bands, privacy-safe active state nurse supply, and competing open roles before opening a req or building a residency offer.
+- `set-up-hospital-hiring-page` — Audit your hospital's Nursing Mastery page (open roles, waiting applications, matched open-to-offers nurses, and detected hiring system), auto-chain Workday/Oracle/Taleo/iCIMS application delivery steps, and set up your employer page.
 - `sponsor-graduating-nurses` — Model retention-based hiring fees vs staffing agencies and plan a Sponsor-a-Student residency cohort before spring or fall graduation.
 
 ## Connect in Claude

@@ -3,7 +3,14 @@
   "mcpServers": {
     "nursing-mastery-employers": {
       "type": "streamable-http",
-      "url": "https://www.nursingmastery.com/mcp/employers"
+      "url": "https://www.nursingmastery.com/mcp/employers",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
     }
   }
 }
