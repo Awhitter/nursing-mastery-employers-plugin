@@ -1,21 +1,18 @@
-# Nursing Mastery for Employers Plugin & Skills
+# Nursing Mastery for Employers
 
-Connect Claude, ChatGPT, Cursor, or any MCP assistant to **Nursing Mastery for Employers** (`nursingmastery.com/for-employers`) to benchmark live local nurse pay and active state nurse supply, inspect competing postings, audit your hospital's Nursing Mastery page (open roles, waiting applications, matched open-to-offers nurses, and detected hiring system), route nurse applications into Workday, Oracle, Taleo, iCIMS, or email, and compare transparent retention-based hiring terms across **6 live MCP tools**.
+See how your nursing openings compare with nearby hospitals. Ask about posted pay, competing shifts or residency deadlines, then check where your applications go.
 
-Built by Higher Learning Technologies (the team behind NCLEX Mastery, trusted by 4M+ nursing students and nurses).
+- “What are other Iowa hospitals offering ICU nurses on nights?”
+- “Which RN residencies around Des Moines close this month?”
+- “We use Workday. Where will a nurse’s résumé arrive?”
 
-- **Employer MCP Server (6 tools, instant access):** `https://www.nursingmastery.com/mcp/employers`
-- **Setup Guide:** https://www.nursingmastery.com/ai-assistants#employers
-- **Employer Hub:** https://www.nursingmastery.com/for-employers
-- **Set Up Your Employer Page:** https://www.nursingmastery.com/for-employers/start
-- **Sponsor Graduating Nursing Students:** https://www.nursingmastery.com/for-employers/sponsor
+A nurse’s complete application goes to the recruiter you name by email. Your assistant can show you how to add Nursing Mastery as a source in your hiring system. It can also look up current hiring terms or sponsorship options for graduating nurses.
 
-## How Nursing Mastery Works for Hospitals and Clinics
+[Set up your hospital page](https://www.nursingmastery.com/for-employers/start) · [Plan a sponsored cohort](https://www.nursingmastery.com/for-employers/sponsor) · [Connection guide](https://www.nursingmastery.com/ai-assistants#employers)
 
-- **We are not a staffing agency.**
-- **Retention-based hiring terms:** You pay nothing until your nurse has stayed three months. Then 5% of first-year salary, and 5% more at one year.
-- **Direct hiring-system delivery:** We put each nurse's application directly into your Workday, Oracle, Taleo, iCIMS, or recruiting inbox.
-- **Sponsor-a-Student cohorts:** Reach graduating nursing students 90 days before graduation inside NCLEX Mastery Pro (cohorts of 25, 50, or 125 graduating students — pull current per-student and cohort pricing live via `get_employer_hiring_terms`, including Mastery Pro access, a hospital sponsor badge in the study flow, a hosted residency Q&A, and priority interviews).
+## Connect the seven public tools
+
+Use `https://www.nursingmastery.com/mcp/employers` in an assistant that supports remote MCP. No sign-in required. The assistant provides information and links. You complete setup on Nursing Mastery.
 
 ## Install Employer Recruiting Skills (`skills.sh`)
 
@@ -23,12 +20,10 @@ Built by Higher Learning Technologies (the team behind NCLEX Mastery, trusted by
 npx skills add Awhitter/nursing-mastery-employers-plugin
 ```
 
-Four focused skills built for hospital recruiters, nurse managers, CNOs, residency directors, and rural HR leads:
-
-- `nursing-mastery-employers` — Complete routing across all 6 live employer recruiting MCP tools.
-- `benchmark-local-nurse-pay` — Pull live local posted RN, LPN/LVN, CNA, NP, CRNA, and CNM pay bands, privacy-safe active state nurse supply, and competing open roles before opening a req or building a residency offer.
-- `set-up-hospital-hiring-page` — Audit your hospital's Nursing Mastery page (open roles, waiting applications, matched open-to-offers nurses, and detected hiring system), auto-chain Workday/Oracle/Taleo/iCIMS application delivery steps, and set up your employer page.
-- `sponsor-graduating-nurses` — Model retention-based hiring fees vs staffing agencies and plan a Sponsor-a-Student residency cohort before spring or fall graduation.
+- `nursing-mastery-employers` picks the tool for a recruiting question.
+- `benchmark-local-nurse-pay` compares posted pay, shifts and residency application windows.
+- `set-up-hospital-hiring-page` checks your public openings and how applications reach your team.
+- `sponsor-graduating-nurses` compares local deadlines and current sponsorship options.
 
 ## Connect in Claude
 
@@ -41,7 +36,7 @@ For Claude Code:
 claude mcp add --transport http nursing-mastery-employers https://www.nursingmastery.com/mcp/employers
 ```
 
-## Connect in ChatGPT, Cursor, or VS Code
+## Connect in Cursor or VS Code
 
 ```json
 {
@@ -56,7 +51,7 @@ claude mcp add --transport http nursing-mastery-employers https://www.nursingmas
 
 ## Looking for a Nursing Job?
 
-Use the companion Nurse Career Plugin at https://github.com/Awhitter/nursing-mastery-plugin (33 live tools for searching 227,000+ US nursing jobs, pay benchmarks, career tools, and a personal Career Locker).
+The [Nursing Mastery career plugin](https://github.com/Awhitter/nursing-mastery-plugin) helps nurses find jobs, check pay, tailor a résumé and prepare for interviews. It offers 22 public tools and 14 more with a free nurse account.
 
 ## License
 
