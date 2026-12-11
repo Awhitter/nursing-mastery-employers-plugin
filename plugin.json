@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nursing-mastery-employers",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Check posted nurse pay, competing postings and residency windows, review your hospital's Nursing Mastery page, and see how nurse applications reach your recruiters.",
   "author": {
     "name": "Higher Learning Technologies",
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Nursing Mastery Employers",
         "shortDescription": "Hospital nurse pay & hiring",
-        "longDescription": "Nursing Mastery Employers is for hospital recruiters, nurse leaders and healthcare HR teams hiring nurses in the US. Ask in your own words about the market you hire in.\n\nYou can ask it to:\n- Check pay. See what current postings in your state offer RNs, LPN/LVNs, CNAs, nurse practitioners, CRNAs and nurse midwives, by specialty, with the middle range and how many postings each figure rests on.\n- See the competition. List current nursing postings near you by city, specialty, license and shift, with the pay each one states and a link to it.\n- Compare residency windows. See when nearby RN residencies, LPN/LVN residencies and NP fellowships take applications and which close soon.\n- Look at your page. See your organization's Nursing Mastery page: open nursing roles, applications waiting for your team, the hiring system we detected, locations and specialties.\n- Get applications to the right person. See how each nurse's complete application reaches your recruiter by email, and the steps to add Nursing Mastery as a source in Workday, Oracle, Taleo, iCIMS or Greenhouse.\n- Read Nursing Mastery's hiring terms and get setup steps for your hospital, hiring system and recruiting goal.\n\nPay figures come from the pay stated on current job postings. The app answers questions and gives links. It does not contact nurses, send messages or sign your organization up for anything.",
+        "longDescription": "Nursing Mastery Employers is for hospital recruiters, nurse leaders and healthcare HR teams hiring nurses in the US. Ask in your own words about the market you hire in.\n\nYou can ask it to:\n- Check pay. See what current postings in your state offer RNs, LPN/LVNs, CNAs, nurse practitioners, CRNAs and nurse midwives, by specialty, with the middle range and how many postings each figure rests on.\n- See the competition. List current nursing postings near you by city, specialty, license and shift, with the pay each one states and a link to it.\n- Compare residency windows. See when nearby RN residencies, LPN/LVN residencies and NP fellowships take applications and which close soon.\n- Look at your page. See your organization's Nursing Mastery page: open nursing roles, applications waiting for your team, the hiring system we detected, locations and specialties.\n- Get applications to the right person. See how each nurse's complete application reaches your recruiter by email, and the steps to add Nursing Mastery as a source in Workday, Oracle, Taleo, iCIMS or Greenhouse.\n- Get a link to share an open nursing role, read hiring terms or set up a hospital page.\n\nPay figures come from the pay stated on current job postings. The app answers questions and gives links. It does not contact nurses, send messages or sign your organization up for anything.",
         "developerName": "Higher Learning Technologies",
         "category": "Business & Operations",
         "capabilities": [
@@ -38,7 +38,7 @@
         "privacyPolicyURL": "https://www.nursingmastery.com/ai-assistants/privacy",
         "termsOfServiceURL": "https://hltmastery.com/eula",
         "defaultPrompt": [
-          "What are hospitals in Ohio posting for ICU RN pay?",
+          "What are hospitals in Ohio posting for ICU nursing pay?",
           "Show me Kaiser Permanente's Nursing Mastery page and open roles.",
           "How do Nursing Mastery applications reach a hospital that uses Workday?"
         ],
@@ -51,13 +51,14 @@
       },
       "onboardingSkill": "./skills/benchmark-local-nurse-pay/SKILL.md",
       "review": {
+        "demo_recording_url": "https://res.cloudinary.com/hlt-media/video/upload/v1797029128/nursing-mastery/chatgpt/nursing-mastery-employers-review-v1.3.1.mp4",
         "test_cases": {
           "positive": [
             {
               "description": "Benchmark posted nurse pay by state and specialty",
-              "prompt": "What are competing hospitals posting for ICU RN pay in Ohio?",
+              "prompt": "What are competing hospitals posting for ICU nursing pay in Ohio?",
               "tools_triggered": "benchmark_nurse_hiring_market",
-              "expected_behavior": "Gives the posted annual pay range for ICU RNs in Ohio (25th percentile, median, 75th percentile), how many postings state pay, how many competing roles are open, and a sign-on bonus figure only where postings state one."
+              "expected_behavior": "Gives the posted annual pay range for ICU nursing jobs in Ohio (25th percentile, median, 75th percentile), how many postings state pay, how many competing roles are open, and a sign-on bonus figure only where postings state one."
             },
             {
               "description": "Inspect competing nurse job postings",
@@ -81,7 +82,7 @@
               "description": "Plan how to receive nurse applications",
               "prompt": "Our hospital in Iowa uses Workday. How do we get started hiring staff nurses with Nursing Mastery?",
               "tools_triggered": "start_employer_setup",
-              "expected_behavior": "Shares a setup link and the Workday routing guide. Explains which recruiter receives applications and how the hospital can add Nursing Mastery as a source. Leaves the actual setup to the hospital."
+              "expected_behavior": "Shares the Iowa hiring link, page setup link and Workday routing guide. Explains which recruiter receives applications and how the hospital can add Nursing Mastery as a source. Leaves the actual setup to the hospital."
             }
           ],
           "negative": [
@@ -106,7 +107,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Version 1.3.0. Hospitals get the setup or hiring system link that fits their next step. Hiring guidance uses the selected state, hiring goal and system when the recruiter supplies them."
+        "release_notes": "Version 1.3.1. Recruiters can open the hiring form for their state and choose whether to share an opening. Page setup and hiring system instructions remain available separately."
       }
     }
   }
