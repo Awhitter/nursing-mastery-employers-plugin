@@ -1,9 +1,11 @@
 ---
 name: set-up-hospital-hiring-page
-description: Use when a hospital or clinic wants to audit its existing Nursing Mastery page, see how nurse applications reach its recruiters and how Nursing Mastery shows in Workday, Oracle, Taleo or iCIMS, or review hiring terms.
+description: Use when a hospital or clinic wants to share an open nursing role, audit its existing Nursing Mastery page, see how nurse applications reach its recruiters and how Nursing Mastery shows in Workday, Oracle, Taleo or iCIMS, or review hiring terms.
 ---
 
 # Set Up Your Hospital Hiring Page & ATS Routing
+
+For a specific vacancy, call `start_employer_setup` with `hiring_goal` set to `fill_open_roles` and the state if known. Share `open_role_url` so the recruiter can review the market and submit the role themselves. With no state, have them enter the hospital or location there first. Keep names of individuals, phone numbers and email addresses out of tool inputs. Opening the link sends no inquiry.
 
 Walk a healthcare hiring team from auditing their current Nursing Mastery page to receiving complete nurse applications. Every nurse's complete application goes straight to the recruiter they name, by email: license, experience, résumé and the nurse's answers to their questions.
 

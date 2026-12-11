@@ -2,8 +2,9 @@
 
 See how your nursing openings compare with nearby hospitals. Ask about posted pay, competing shifts or residency deadlines, then check where your applications go.
 
-- “What are other Iowa hospitals offering ICU nurses on nights?”
+- “What are other Iowa hospitals offering ICU nurses?”
 - “Which RN residencies around Des Moines close this month?”
+- “I have an open nursing role in Iowa. Where can I share it?”
 - “We use Workday. Where will a nurse’s résumé arrive?”
 
 A nurse’s complete application goes to the recruiter you name by email. Your assistant can show you how to add Nursing Mastery as a source in your hiring system. It can also look up current hiring terms or sponsorship options for graduating nurses.
@@ -12,7 +13,9 @@ A nurse’s complete application goes to the recruiter you name by email. Your a
 
 ## Connect the seven public tools
 
-Use `https://www.nursingmastery.com/mcp/employers` in an assistant that supports remote MCP. No sign-in required. The assistant provides information and links. You complete setup on Nursing Mastery.
+Use `https://www.nursingmastery.com/mcp/employers` in an assistant that supports remote MCP. No sign-in required. The assistant provides information and links. You decide whether to submit a role or set up a page on Nursing Mastery.
+
+[Watch five recruiting questions answered with the public tools](https://res.cloudinary.com/hlt-media/video/upload/v1797029128/nursing-mastery/chatgpt/nursing-mastery-employers-review-v1.3.1.mp4).
 
 ## Install Employer Recruiting Skills (`skills.sh`)
 
