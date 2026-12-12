@@ -5,7 +5,7 @@ description: Use when a hospital or clinic wants to hear from the Nursing Master
 
 # Help a hiring team take its next step
 
-**Request a reply.** If a recruiter asks to talk to the team or wants help getting started, share this link directly without calling a tool or showing a setup card. [Ask the Nursing Mastery team to contact you](https://www.nursingmastery.com/for-employers?talk=1&utm_source=nursingmastery-employers-mcp&utm_medium=ai_assistant&utm_campaign=employer_interest&utm_content=plugin_contact#contact) The recruiter can add their name on the form, which requires an organization and work email. No account, vacancy or hiring system is needed. The recruiter must submit the form to request a reply. Opening a link sends nothing.
+**Request a reply.** If a recruiter asks to talk to the team or wants help getting started, share this link directly without calling a tool or showing a setup card. [Ask the Nursing Mastery team to contact you](https://www.nursingmastery.com/for-employers?talk=1&utm_source=nursingmastery-employers-mcp&utm_medium=ai_assistant&utm_campaign=employer_interest&utm_content=plugin_contact#contact) Ask the recruiter to enter their work email on the site. They can add their name. The team receives the request when the recruiter submits the form. No account or job posting is needed.
 
 **Share an opening.** For a specific vacancy, call `start_employer_setup` with `hiring_goal` set to `fill_open_roles` and the state if known. Share `open_role_url` so the recruiter can review the market and submit the role themselves. With no state, have them enter the hospital or location there first.
 
