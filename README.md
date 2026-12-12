@@ -7,7 +7,7 @@ See how your nursing openings compare with nearby hospitals. Ask about posted pa
 - “I have an open nursing role in Iowa. Where can I share it?”
 - “We use Workday. Where will a nurse’s résumé arrive?”
 
-Hiring an RN for nights? [Ask the Nursing Mastery team about your opening](https://www.nursingmastery.com/for-employers?talk=1&utm_source=nursingmastery-employers-mcp&utm_medium=referral&utm_campaign=employer_interest&utm_content=github_readme#contact). Enter your organization and work email. You can add your name so we know who to reply to. No account or job posting required.
+Hiring for nights? [Ask the Nursing Mastery team how to reach RNs near you](https://www.nursingmastery.com/for-employers?talk=1&utm_source=nursingmastery-employers-mcp&utm_medium=referral&utm_campaign=employer_interest&utm_content=github_readme#contact). Enter your work email and add your name if you’d like. Submit the form to request a reply. No account or job posting required.
 
 A nurse’s complete application goes to the recruiter you name by email. Your assistant can show you how to add Nursing Mastery as a source in your hiring system. It can also look up current hiring terms or sponsorship options for graduating nurses.
 
