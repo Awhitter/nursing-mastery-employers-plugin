@@ -7,13 +7,15 @@ See how your nursing openings compare with nearby hospitals. Ask about posted pa
 - “I have an open nursing role in Iowa. Where can I share it?”
 - “We use Workday. Where will a nurse’s résumé arrive?”
 
+Hiring an RN for nights? [Ask the Nursing Mastery team about your opening](https://www.nursingmastery.com/for-employers?talk=1&utm_source=nursingmastery-employers-mcp&utm_medium=referral&utm_campaign=employer_interest&utm_content=github_readme#contact). Enter your organization and work email. You can add your name so we know who to reply to. No account or job posting required.
+
 A nurse’s complete application goes to the recruiter you name by email. Your assistant can show you how to add Nursing Mastery as a source in your hiring system. It can also look up current hiring terms or sponsorship options for graduating nurses.
 
 [Set up your hospital page](https://www.nursingmastery.com/for-employers/start) · [Plan a sponsored cohort](https://www.nursingmastery.com/for-employers/sponsor) · [Connection guide](https://www.nursingmastery.com/ai-assistants#employers)
 
 ## Connect the seven public tools
 
-Use `https://www.nursingmastery.com/mcp/employers` in an assistant that supports remote MCP. No sign-in required. The assistant provides information and links. You decide whether to submit a role or set up a page on Nursing Mastery.
+Use `https://www.nursingmastery.com/mcp/employers` in an assistant that supports remote MCP. No sign-in required. The assistant provides information and links. You choose whether to request a reply, submit a role or set up a page on Nursing Mastery.
 
 [Watch five recruiting questions answered with the public tools](https://res.cloudinary.com/hlt-media/video/upload/v1797029128/nursing-mastery/chatgpt/nursing-mastery-employers-review-v1.3.1.mp4).
 
