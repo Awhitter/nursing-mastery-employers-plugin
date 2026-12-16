@@ -56,7 +56,7 @@ claude mcp add --transport http nursing-mastery-employers https://www.nursingmas
 
 ## Looking for a Nursing Job?
 
-The [Nursing Mastery career plugin](https://github.com/Awhitter/nursing-mastery-plugin) helps nurses find jobs, check pay, tailor a résumé and prepare for interviews. It offers 22 public tools and 14 more with a free nurse account.
+The [Nursing Mastery career plugin](https://github.com/Awhitter/nursing-mastery-plugin) helps nurses find jobs, check pay, tailor a résumé and prepare for interviews. It offers 34 public tools and 14 more with a free nurse account.
 
 ## License
 
