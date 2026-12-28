@@ -5,15 +5,15 @@
     "email": "support@nursingmastery.com"
   },
   "metadata": {
-    "description": "Official Nursing Mastery for Employers plugin: local nurse pay benchmarks, hospital page audit, ATS routing, and retention-based hiring.",
-    "version": "1.4.0"
+    "description": "Official Nursing Mastery plugin for hospital hiring teams: posted nurse pay, competing openings, residency dates and how applications reach your hiring system.",
+    "version": "1.4.1"
   },
   "plugins": [
     {
       "name": "nursing-mastery-employers",
       "source": "./",
       "description": "Check posted nurse pay, competing postings and residency windows, review your hospital's Nursing Mastery page, and see how nurse applications reach your recruiters.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": {
         "name": "Higher Learning Technologies",
         "email": "support@nursingmastery.com"
